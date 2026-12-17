@@ -8,4 +8,4 @@ inputs:
     default: ${{ github.token }}
 runs:
   using: 'docker'
-  image: 'docker://scottg489/loglint-action'
+  image: 'docker://scottg489/loglint-action@sha256:39acae8998de9c729f404024739b324c9bde7115433e5f120cb8ae51418ad165'
